@@ -1,0 +1,18 @@
+# Python / backend
+venv/
+venv2/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+uploaded_docs/
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
