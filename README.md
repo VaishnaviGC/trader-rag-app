@@ -132,3 +132,8 @@ trader-rag-app/
     │       └── CitationsPanel.jsx
     └── package.json
 ```
+
+###Output ScreenShots
+
+###CHAT
+![CHAT](screenshots/chat.png)
